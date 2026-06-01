@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           <div>
-            <Logo className="text-white mb-4" />
+            <Logo variant="transparent" className="h-8 w-auto mb-4" />
           </div>
 
           <div className="md:col-span-1 flex gap-6 justify-center md:justify-start">

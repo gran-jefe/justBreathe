@@ -33,7 +33,7 @@ export default function Navbar() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
-        <Logo size="md" />
+        <Logo className="h-8 w-auto sm:h-10" />
 
         <div className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => (

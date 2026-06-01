@@ -1,0 +1,10 @@
+<svg viewBox="0 0 300 170" xmlns="http://www.w3.org/2000/svg" width="300" height="170">
+  <rect x="110" y="5" width="80" height="80" rx="20" fill="#6B5B8C"/>
+  <circle cx="150" cy="45" r="26" fill="none" stroke="#FDF2EC" stroke-width="2"/>
+  <circle cx="150" cy="45" r="17" fill="none" stroke="#FDF2EC" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="150" cy="45" r="8" fill="#FDF2EC"/>
+  <path d="M138 45 Q143 37 150 45 Q157 53 162 45" fill="none" stroke="#6B5B8C" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="150" y="116" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="700" letter-spacing="4" fill="#2C1E3A">JUST BREATHE</text>
+  <line x1="80" y1="127" x2="220" y2="127" stroke="#D4C4E0" stroke-width="0.8"/>
+  <text x="150" y="143" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" letter-spacing="6" fill="#C4622A">NO PRESSURE</text>
+</svg>
