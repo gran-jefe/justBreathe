@@ -7,7 +7,10 @@
       "Bash(sed -i '' 's/\"name\": \".*\"/\"name\": \"just-breathe\"/' package.json)",
       "Bash(curl -s http://localhost:3000)",
       "Bash(pkill -9 -f \"npm run dev\")",
-      "Bash(curl -s http://localhost:3001)"
+      "Bash(curl -s http://localhost:3001)",
+      "Bash(git remote *)",
+      "Bash(git add *)",
+      "Bash(git commit -m 'Initial Just Breathe landing page *)"
     ]
   }
 }
