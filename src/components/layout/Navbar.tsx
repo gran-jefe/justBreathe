@@ -24,6 +24,7 @@ export default function Navbar() {
     { label: 'About', href: '#about' },
     { label: 'What I Offer', href: '#offer' },
     { label: 'How It Works', href: '#how-it-works' },
+    { label: 'Resources', href: '/resources' },
   ];
 
   return (
