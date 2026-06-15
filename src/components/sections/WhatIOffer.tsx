@@ -27,7 +27,7 @@ const services = [
     icon: BookOpen,
     title: 'Resources',
     description: 'Guides, prompts, and tools you can use today',
-    price: 'Free',
+    price: null,
     cta: 'Get started',
     isPaid: false,
   },
@@ -55,17 +55,19 @@ export default function WhatIOffer() {
                   </h3>
                   <p className="text-brand-text mb-6 flex-grow">{service.description}</p>
 
-                  <div className="mb-4">
-                    <span
-                      className={`inline-block px-3 py-1 rounded-full text-sm font-medium ${
-                        service.isPaid
-                          ? 'bg-brand-accent/10 text-brand-accent'
-                          : 'bg-brand-lavender/30 text-brand-text'
-                      }`}
-                    >
-                      {service.price}
-                    </span>
-                  </div>
+                  {service.price && (
+                    <div className="mb-4">
+                      <span
+                        className={`inline-block px-3 py-1 rounded-full text-sm font-medium ${
+                          service.isPaid
+                            ? 'bg-brand-accent/10 text-brand-accent'
+                            : 'bg-brand-lavender/30 text-brand-text'
+                        }`}
+                      >
+                        {service.price}
+                      </span>
+                    </div>
+                  )}
 
                   {!service.isPaid ? (
                     <Link href="/resources" className="w-full">
