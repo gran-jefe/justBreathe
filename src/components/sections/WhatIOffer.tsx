@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { MessageCircle, Users, BookOpen } from 'lucide-react';
 import AnimatedSection from '@/components/ui/AnimatedSection';
 import Button from '@/components/ui/Button';
@@ -24,7 +25,7 @@ const services = [
   },
   {
     icon: BookOpen,
-    title: 'Free Resources',
+    title: 'Resources',
     description: 'Guides, prompts, and tools you can use today',
     price: 'Free',
     cta: 'Get started',
@@ -66,16 +67,24 @@ export default function WhatIOffer() {
                     </span>
                   </div>
 
-                  <a
-                    href={WHATSAPP_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-full"
-                  >
-                    <Button variant={service.isPaid ? 'filled' : 'outlined'} className="w-full">
-                      {service.cta}
-                    </Button>
-                  </a>
+                  {!service.isPaid ? (
+                    <Link href="/resources" className="w-full">
+                      <Button variant={service.isPaid ? 'filled' : 'outlined'} className="w-full">
+                        {service.cta}
+                      </Button>
+                    </Link>
+                  ) : (
+                    <a
+                      href={WHATSAPP_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full"
+                    >
+                      <Button variant={service.isPaid ? 'filled' : 'outlined'} className="w-full">
+                        {service.cta}
+                      </Button>
+                    </a>
+                  )}
                 </div>
               </AnimatedSection>
             );
